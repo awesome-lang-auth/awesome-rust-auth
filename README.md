@@ -1,6 +1,6 @@
 # awesome-rust-auth
 
-`awesome-rust-auth` is a framework-agnostic Rust authentication crate inspired by [awesome-node-auth](https://www.awesomenodeauth.com).
+`awesome-rust-auth` is a framework-agnostic Rust authentication crate inspired by [awesome-node-auth](https://awesomelangauth.com).
 
 ## Parity Snapshot vs `awesome-node-auth`
 
